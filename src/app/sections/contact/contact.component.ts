@@ -17,15 +17,16 @@ interface ContactLink {
       <div class="container">
         <header class="masthead">
           <div class="masthead-rule">
-            <span class="rule-tag">CHAPTER THREE</span>
+            <span class="rule-tag">CHAPTER THREE · HIRING</span>
           </div>
           <h2 class="archive-title">
-            <em>Initiate</em> Correspondence
+            <em>Get in</em> Touch
           </h2>
           <p class="archive-subtitle">
-            Looking for a senior engineer who has shipped both at
-            <em>billion-dollar institutions</em> and <em>solo</em>?
-            Two channels, both read.
+            Open to <em>senior, staff or principal</em> full-stack roles —
+            Zürich on-site / hybrid, or fully remote across EU time zones.
+            <em>Permanent or contract.</em>
+            Email is the fastest route; every message is read.
           </p>
         </header>
 
@@ -319,6 +320,13 @@ interface ContactLink {
 export class ContactComponent {
   readonly links: ContactLink[] = [
     {
+      channel: 'DIRECT · FASTEST',
+      label: 'Email',
+      url: 'mailto:coreymusa@outlook.com',
+      urlText: 'coreymusa@outlook.com',
+      icon: '',
+    },
+    {
       channel: 'PROFESSIONAL',
       label: 'LinkedIn',
       url: 'https://www.linkedin.com/in/corey-musa/',
@@ -326,10 +334,10 @@ export class ContactComponent {
       icon: '',
     },
     {
-      channel: 'DIRECT',
-      label: 'Electronic Mail',
-      url: 'mailto:coreymusa@outlook.com',
-      urlText: 'coreymusa@outlook.com',
+      channel: 'CODE',
+      label: 'GitHub',
+      url: 'https://github.com/coeymusa',
+      urlText: 'github.com/coeymusa',
       icon: '',
     },
   ];

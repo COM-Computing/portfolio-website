@@ -312,7 +312,7 @@ export const PROJECTS: Project[] = [
         ref: 'FPS-2025-014',
         scope: 'GDPR · ISO 27001 · SOC 2',
         status: 'CERTIFIED',
-        signedBy: 'C. Musa, AD',
+        signedBy: 'C., AD',
       },
     },
   },

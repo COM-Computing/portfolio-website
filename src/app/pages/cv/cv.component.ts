@@ -28,7 +28,7 @@ import { RouterLink } from '@angular/router';
             <em>The</em> Author<span class="period">.</span>
           </h1>
           <p class="cv-subtitle">
-            Corey Musa <span class="sep">·</span> <em>Full-stack engineer</em>
+            Corey <span class="sep">·</span> <em>Full-stack engineer</em>
             <span class="sep">·</span> Zürich, CH
           </p>
         </header>

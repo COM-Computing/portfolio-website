@@ -17,7 +17,7 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
         </div>
 
         <div class="footer-meta">
-          <span class="mono">© MMXXVI · CMUSA</span>
+          <span class="mono">© MMXXVI</span>
           <span class="mono mono-faint">FOLIO 1</span>
         </div>
       </div>

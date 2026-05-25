@@ -22,47 +22,51 @@ import { CardOracleComponent } from '../card-oracle/card-oracle.component';
         <aside class="marginalia">
           <span class="folio-num">№ 01</span>
           <div class="margin-meta">
-            <span class="meta-label">subject</span>
-            <span class="meta-value">portfolio</span>
-          </div>
-          <div class="margin-meta">
-            <span class="meta-label">archivist</span>
-            <span class="meta-value">corey musa</span>
+            <span class="meta-label">based</span>
+            <span class="meta-value">zürich, ch</span>
           </div>
           <div class="margin-meta">
             <span class="meta-label">discipline</span>
-            <span class="meta-value">full-stack engineering</span>
+            <span class="meta-value">full-stack · fintech · ai</span>
+          </div>
+          <div class="margin-meta">
+            <span class="meta-label">years shipping</span>
+            <span class="meta-value">nine</span>
           </div>
         </aside>
 
         <!-- Center: title -->
         <div class="title-block">
-          <p class="eyebrow">an archive of the works of</p>
+          <p class="eyebrow">senior full-stack engineer · fintech · ai</p>
           <h1 class="display-name">
-            <span class="given">Corey</span>
-            <span class="surname">Musa<em class="period">.</em></span>
+            <span class="given">Corey<em class="period">.</em></span>
           </h1>
           <h2 class="cave-title">
             <span class="cave-prefix">the</span>
             <span class="cave-word">Code Cave</span>
           </h2>
 
-          <div class="abstract-rule"><span>ABSTRACT</span></div>
+          <div class="abstract-rule"><span>OPEN TO WORK</span></div>
 
           <p class="abstract">
-            A curated archive of ten entries — AI-driven
-            <em>SaaS platforms</em>, fintech systems, machine-learning pipelines,
-            developer tooling, and consultancy services. Built solo.
-            Shipped in production. Collected, here, in one place.
+            <em>Senior, staff or principal</em> full-stack roles —
+            Zürich on-site or hybrid, or fully remote across EU time zones.
+            Nine years in fintech and banking. Most recently
+            <em>Associate Director at UBS</em>, on the receiving side of the
+            UBS / Credit Suisse merger. Three AI products shipped
+            <em>solo in six months</em>. Permanent or contract.
           </p>
 
           <div class="cta-row">
-            <button class="btn-primary" (click)="scrollToProjects()">
-              <span>Begin Reading</span>
-              <span class="btn-arrow">↓</span>
-            </button>
-            <a class="btn-ghost" href="#contact" (click)="scrollToContact($event)">
-              <span class="mono">$</span> initiate contact
+            <a class="btn-primary" href="mailto:coreymusa@outlook.com">
+              <span>Email me</span>
+              <span class="btn-arrow">→</span>
+            </a>
+            <a class="btn-ghost" href="/cv">
+              <span class="mono">$</span> view cv
+            </a>
+            <a class="btn-ghost" href="#projects" (click)="scrollToProjects(); $event.preventDefault()">
+              <span class="mono">$</span> shipped work
             </a>
           </div>
         </div>
@@ -74,7 +78,7 @@ import { CardOracleComponent } from '../card-oracle/card-oracle.component';
 
           <div class="status-pulse">
             <span class="pulse-dot"></span>
-            <span class="status-text">accepting commissions</span>
+            <span class="status-text">available · zürich / eu remote</span>
           </div>
         </aside>
       </div>
