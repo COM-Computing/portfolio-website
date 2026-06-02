@@ -589,6 +589,7 @@ export const PROJECTS: Project[] = [
     icon: '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01"/><path d="M18 12h.01"/>',
     theme: 'fintech-ledger',
     accent: '#d4a24a',
+    staticPreview: 'assets/projects/reclaim.png',
     previewCaption: 'fig. 12 — recla.im · live · 16 markets',
     hideSpecimen: true,
     specimen: {
