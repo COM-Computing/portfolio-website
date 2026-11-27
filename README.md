@@ -23,6 +23,10 @@ A curated archive of shipped work — AI-driven SaaS platforms, regulated fintec
 
 Angular 19 (standalone components, lazy-loaded routes), TypeScript 5.7, SCSS, OnPush change detection. No UI framework dependency by design — every section is hand-built.
 
+## Deployment
+
+Railway serves [coreyscodecave.com](https://www.coreyscodecave.com/) from the `main` branch of [COM-Computing/portfolio-website](https://github.com/COM-Computing/portfolio-website).
+
 ## Local development
 
 ```bash
