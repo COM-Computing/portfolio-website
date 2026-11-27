@@ -58,3 +58,5 @@ src/app/
 ---
 
 *Hiring? Read the [profile README](https://github.com/coeymusa) for the full pitch.*
+
+The same branch deploys to the [Vercel portfolio](https://corey-portfolio-ten.vercel.app/) on the COM Computing team.
